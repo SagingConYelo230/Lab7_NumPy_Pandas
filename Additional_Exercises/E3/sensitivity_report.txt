@@ -1,0 +1,40 @@
+SENSITIVITY AND ROBUSTNESS REPORT
+Student: EBALLA TUPM_26_1905
+Random Seed: 261905
+Difference = Fail mean - Pass mean
+
+Selected Features: Feature_063, Feature_084, Feature_528, Feature_540, Feature_554
+Bootstrap Repetitions: 250
+Largest Change in Mean Difference: 0.0834631 (Feature_554)
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Features with Changed CI Conclusion: None
+Reproducibility Verified: True
+
+Results per feature:
+Feature_063
+  Available-case: difference -0.657772, bootstrap mean -0.54461, 95% CI [-2.45396, 1.42627], rank 3
+  Median-imputed: difference -0.656401, bootstrap mean -0.524254, 95% CI [-2.4608, 1.48373], rank 3
+Feature_084
+  Available-case: difference -0.050769, bootstrap mean -0.0510558, 95% CI [-0.146504, 0.0503356], rank 2
+  Median-imputed: difference -0.0507772, bootstrap mean -0.0539381, 95% CI [-0.153509, 0.0352848], rank 2
+Feature_528
+  Available-case: difference -0.0790737, bootstrap mean -0.0683798, 95% CI [-0.377558, 0.241811], rank 5
+  Median-imputed: difference -0.0790737, bootstrap mean -0.0747184, 95% CI [-0.369284, 0.274499], rank 5
+Feature_540
+  Available-case: difference -0.0847707, bootstrap mean -0.0973037, 95% CI [-0.320863, 0.154634], rank 4
+  Median-imputed: difference -0.0848522, bootstrap mean -0.0936353, 95% CI [-0.348262, 0.166452], rank 4
+Feature_554
+  Available-case: difference 0.471385, bootstrap mean 0.485958, 95% CI [-0.135874, 1.36181], rank 1
+  Median-imputed: difference 0.387922, bootstrap mean 0.392359, 95% CI [-0.160022, 1.13272], rank 1
+
+Interpretation:
+- The difference sign changed for 0 of 5 features.
+- The ranking changed for 0 of 5 features.
+- Whether the CI excludes zero changed for 0 of 5 features.
+- A CI that includes zero means the direction of the difference is uncertain.
+- Median imputation fills gaps with one value, which can affect means and spread.
+  The intervals do not include all uncertainty about the missing values.
+- The largest raw change depends on each feature's measurement scale.
+- These are descriptive results for five features. They do not show that a
+  measurement causes failure, and no multiple-comparison correction was applied.
